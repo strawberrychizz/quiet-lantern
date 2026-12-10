@@ -5,15 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kalender Audit TI 2027</title>
 <meta name="claude:search" content="Kalender tahunan 2027 berisi jadwal penugasan audit TI: empat penugasan terencana dengan fase perencanaan, field work dan pelaporan, empat jendela cadangan insidentil, serta libur nasional dan cuti bersama. Ada ringkasan lini masa tahunan dan dua belas kalender bulanan; klik penugasan untuk menyorot, arahkan kursor ke tanggal untuk detail. Juga disebut kalender rencana audit tahunan atau annual audit plan.">
+<script>try{var _t=localStorage.getItem('aap-theme');if(_t==='dark'||_t==='light')document.documentElement.dataset.theme=_t}catch(e){}</script>
 <style>
 :root{
-  --bg:#f3f7ff;color-scheme:light;--card:#ffffff;--fg:#141821;--mut:#667085;--soft:#98a2b3;--line:#e7e9ee;
+  --bg:#f3f7ff;--g1:#eaf2ff;--g2:#f6f9ff;--g3:#fbfcff;color-scheme:light;--card:#ffffff;--fg:#141821;--mut:#667085;--soft:#98a2b3;--line:#e7e9ee;
   --hol:#d92d20;--ins:#98a2b3;--radius:14px;
   --shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.04);
 }
+html[data-theme="dark"]{
+  --bg:#0e1116;--g1:#111826;--g2:#0e1219;--g3:#0e1116;color-scheme:dark;
+  --card:#171b22;--fg:#eceff4;--mut:#9aa3b2;--soft:#6b7585;--line:#262c36;--hol:#f97066;--ins:#667085;
+  --shadow:0 1px 2px rgba(0,0,0,.35)
+}
+@media (prefers-color-scheme:dark){
+html:not([data-theme]){
+  --bg:#0e1116;--g1:#111826;--g2:#0e1219;--g3:#0e1116;color-scheme:dark;
+  --card:#171b22;--fg:#eceff4;--mut:#9aa3b2;--soft:#6b7585;--line:#262c36;--hol:#f97066;--ins:#667085;
+  --shadow:0 1px 2px rgba(0,0,0,.35)
+}
+}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:linear-gradient(180deg,#eaf2ff 0,#f6f9ff 420px,#fbfcff 100%) fixed;background-color:var(--bg);color:var(--fg);
+body{margin:0;background:linear-gradient(180deg,var(--g1) 0,var(--g2) 420px,var(--g3) 100%) fixed;background-color:var(--bg);color:var(--fg);
   font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1180px;margin:0 auto;padding:32px 20px 48px}
@@ -25,6 +38,15 @@ h1,h2,h3,p{margin:0}
 h1{font-size:30px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
 h1 span{color:var(--soft);font-weight:600}
 .asof{font-size:12.5px;color:var(--mut);text-align:right}
+
+/* theme toggle */
+.hd-r{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow)}
+.seg button{all:unset;cursor:pointer;box-sizing:border-box;font-size:12.5px;font-weight:600;color:var(--mut);padding:5px 12px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;transition:background .15s,color .15s}
+.seg button:hover{color:var(--fg)}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--card)}
+.seg button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.seg svg{width:14px;height:14px;flex:none}
 
 /* now banner */
 .now{display:flex;justify-content:space-between;align-items:center;gap:14px 28px;flex-wrap:wrap;background:var(--card);
@@ -142,7 +164,7 @@ details[open] summary::after{content:"\2212"}
 .note{font-size:12px;color:var(--mut);line-height:1.6;max-width:880px}
 
 /* tooltip */
-#tip{position:fixed;pointer-events:none;display:none;z-index:20;max-width:270px;
+#tip{border:1px solid rgba(255,255,255,.1);position:fixed;pointer-events:none;display:none;z-index:20;max-width:270px;
   background:#101828;color:#fff;border-radius:10px;padding:8px 11px;font-size:12px;line-height:1.4;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 #tip b{display:block;font-weight:650}
 #tip span{display:block;color:#cbd2de}
@@ -152,6 +174,7 @@ details[open] summary::after{content:"\2212"}
   .wrap{padding:22px 14px 36px}
   h1{font-size:25px}
   .asof{text-align:left}
+  .hd-r{align-items:flex-start}
   .stats{grid-template-columns:repeat(2,1fr)}
   .tr{grid-template-columns:78px 1fr;gap:8px}
   .tr .lb i{display:none}
@@ -172,7 +195,14 @@ details[open] summary::after{content:"\2212"}
       <p class="eyebrow">SPI Audit TI &middot; Divisi Teknologi Informasi, Kantor Pusat</p>
       <h1>Kalender Audit TI <span>2027</span></h1>
     </div>
-    <p class="asof">Jadwal rencana per 8 Desember 2026<br>Belum memperhitungkan cuti individu</p>
+    <div class="hd-r">
+      <div class="seg" role="group" aria-label="Tema tampilan">
+        <button type="button" data-th="auto" aria-pressed="true" title="Ikuti pengaturan perangkat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>Otomatis</button>
+        <button type="button" data-th="light" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Terang</button>
+        <button type="button" data-th="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>Gelap</button>
+      </div>
+      <p class="asof">Jadwal rencana per 8 Desember 2026<br>Belum memperhitungkan cuti individu</p>
+    </div>
   </header>
 
   <section class="stats" id="stats" aria-label="Ringkasan"></section>
@@ -188,7 +218,7 @@ details[open] summary::after{content:"\2212"}
     <span><i style="background:#667085;background-image:repeating-linear-gradient(135deg,transparent 0 3px,rgba(255,255,255,.4) 3px 5px)"></i>Pelaporan (7 hk)</span>
     <span><i style="background:color-mix(in srgb,var(--hol) 13%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hol) 40%,transparent)"></i>Libur nasional / cuti bersama</span>
     <span><i style="background:var(--card);box-shadow:0 0 0 2px #667085"></i>Hari pertama dan terakhir</span>
-    <span><i class="kmk"></i>Tgl 25: kirim laporan monitoring TL ke bagian pelaporan</span>
+    <span><i class="kmk"></i>Kirim laporan monitoring TL (tgl 25; bila libur, hari kerja berikutnya)</span>
   </div>
 
   <div class="sec"><h2>Kalender bulanan</h2></div>
@@ -200,7 +230,7 @@ details[open] summary::after{content:"\2212"}
   <details class="card" id="td"><summary id="ts"></summary><div class="hl" id="tll"></div></details>
   <details class="card" id="hd"><summary id="hs"></summary><div class="hl" id="hl"></div></details>
 
-  <p class="note">Hari kerja dihitung di luar Sabtu-Minggu, libur nasional dan cuti bersama 2027 (SKB 3 Menteri; perlu dicocokkan dengan salinan resmi). Insidentil adalah cadangan 30 hari kerja yang dapat digeser bila ada penugasan mendesak. Laporan monitoring tindak lanjut (TL) dikirim ke bagian pelaporan setiap tanggal 25; bila tanggal 25 jatuh pada akhir pekan atau libur, tanggal tetap ditandai dan hari kerja sebelumnya ditampilkan hanya sebagai acuan (belum ditetapkan sebagai aturan). Status "Akan datang / Jatuh tempo / Telah lewat" dihitung dari tanggal saja dan tidak menunjukkan apakah laporan sudah terkirim.</p>
+  <p class="note">Hari kerja dihitung di luar Sabtu-Minggu, libur nasional dan cuti bersama 2027 (SKB 3 Menteri; perlu dicocokkan dengan salinan resmi). Insidentil adalah cadangan 30 hari kerja yang dapat digeser bila ada penugasan mendesak. Laporan monitoring tindak lanjut (TL) dikirim ke bagian pelaporan setiap tanggal 25; bila tanggal 25 jatuh pada akhir pekan atau libur, pengiriman dilakukan pada hari kerja pertama sesudahnya. Status "Akan datang / Jatuh tempo / Telah lewat" dihitung dari tanggal saja dan tidak menunjukkan apakah laporan sudah terkirim.</p>
 </div>
 <div id="tip" role="tooltip"></div>
 
@@ -230,9 +260,12 @@ const reason=d=>{const h=HOLX[isoOf(d)],w=d.getUTCDay();return h?h[1]:(w===0||w=
 const prevWD=d=>{let x=new Date(d.getTime());do{x=new Date(x.getTime()-DAY)}while(nonWork(x));return x};
 const dleft=d=>Math.round((d-TD)/DAY);
 const tlStatus=(d,short)=>{const n=dleft(d);return n>0?(short?'Akan datang':'Akan datang, '+n+' hari lagi'):n===0?'Jatuh tempo hari ini':'Telah lewat'};
-const tlNote=d=>nonWork(d)?'Tgl 25 jatuh pada '+reason(d)+'; acuan hari kerja sebelumnya: '+fmDay(prevWD(d)):'';
+const nextWD=d=>{let x=new Date(d.getTime());while(nonWork(x))x=new Date(x.getTime()+DAY);return x};
+const tlDue=(y,m)=>nextWD(new Date(Date.UTC(y,m,25)));
+const shiftR=(y,m)=>{const d=new Date(Date.UTC(y,m,25));return nonWork(d)?reason(d).replace(/\s*\(.*?\)\s*/g,''):''};
+const tlNote=(y,m)=>{const r=shiftR(y,m);return r?'Tgl 25 jatuh pada '+r+'; dikirim hari kerja berikutnya':''};
 const TLH='Laporan monitoring TL ke bagian pelaporan';
-const t25=(()=>{let d=new Date(Date.UTC(TD.getUTCFullYear(),TD.getUTCMonth(),25));if(d<TD)d=new Date(Date.UTC(TD.getUTCFullYear(),TD.getUTCMonth()+1,25));return d})();
+const tNext=(()=>{const y=TD.getUTCFullYear(),m=TD.getUTCMonth();let d=tlDue(y,m);if(d<TD)d=tlDue(y,m+1);return d})();
 
 DATA.P.forEach((p,k)=>{
   const ds=Object.keys(DATA.cells).filter(d=>DATA.cells[d].t==='P'&&DATA.cells[d].k===k).sort();
@@ -260,6 +293,19 @@ function status(){
 })();
 
 
+/* theme toggle (Otomatis = ikuti perangkat) */
+(function(){
+  const root=document.documentElement,btns=document.querySelectorAll('.seg button');
+  const sync=()=>{const cur=root.dataset.theme||'auto';btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.th===cur?'true':'false'))};
+  sync();
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    const th=b.dataset.th;
+    if(th==='auto')delete root.dataset.theme;else root.dataset.theme=th;
+    sync();
+    try{if(th==='auto')localStorage.removeItem('aap-theme');else localStorage.setItem('aap-theme',th)}catch(e){}
+  }));
+})();
+
 /* phase starts per assignment */
 DATA.P.forEach((p,k)=>{
   const ds=Object.keys(DATA.cells).filter(d=>DATA.cells[d].t==='P'&&DATA.cells[d].k===k).sort();
@@ -270,12 +316,12 @@ DATA.P.forEach((p,k)=>{
 /* stats */
 (function(){
   const tot=DATA.P.reduce((a,p)=>a+p.t,0),fw=DATA.P.reduce((a,p)=>a+p.fw,0),ins=DATA.I.reduce((a,w)=>a+w[2],0);
-  const n=dleft(t25),nw=nonWork(t25);
+  const n=dleft(tNext),sr=shiftR(tNext.getUTCFullYear(),tNext.getUTCMonth());
   $('stats').innerHTML=
    `<div class="st"><small>Penugasan terencana</small><b>${DATA.P.length}<em>penugasan</em></b></div>`+
    `<div class="st"><small>Total hari kerja penugasan</small><b>${tot}<em>hk &middot; ${fw} field work</em></b></div>`+
    `<div class="st"><small>Cadangan insidentil</small><b>${ins}<em>hk &middot; ${DATA.I.length} jendela</em></b></div>`+
-   `<div class="st"><small>Laporan monitoring TL berikutnya</small><b class="nx">${t25.getUTCDate()} ${BL[t25.getUTCMonth()].slice(0,3)} ${t25.getUTCFullYear()}</b><span class="nx-s">${n===0?'Jatuh tempo hari ini':n+' hari lagi'}${nw?' &middot; jatuh pada '+reason(t25):''}</span></div>`;
+   `<div class="st"><small>Laporan monitoring TL berikutnya</small><b class="nx">${tNext.getUTCDate()} ${BL[tNext.getUTCMonth()].slice(0,3)} ${tNext.getUTCFullYear()}</b><span class="nx-s">${n===0?'Jatuh tempo hari ini':n+' hari lagi'}${sr?' &middot; bergeser dari tgl 25 ('+sr+')':''}</span></div>`;
 })();
 
 /* timeline */
@@ -293,7 +339,7 @@ DATA.P.forEach((p,k)=>{
   h+=`<div class="tr" data-k="${IK}"><span class="lb"><i style="background:var(--ins)"></i>Insidentil</span><div class="track">${lines()}`+
      DATA.I.map((w,j)=>`<div class="ibar" style="left:${pos(w[0])}%;width:${posEnd(w[1])-pos(w[0])}%" title="Insidentil jendela ${j+1}: ${fm(w[0])} - ${fm(w[1])}"></div>`).join('')+`</div></div>`;
   h+=`<div class="tr"><span class="lb"><i style="background:#f59e0b"></i>Laporan TL</span><div class="track">${lines()}`+
-     BL.map((n,m)=>`<i class="mkd" style="left:${pos('2027-'+pad(m+1)+'-25')+50/YD}%" title="25 ${n}: ${TLH}"></i>`).join('')+`</div></div>`;
+     BL.map((n,m)=>`<i class="mkd" style="left:${pos(isoOf(tlDue(2027,m)))+50/YD}%" title="${fmDay(tlDue(2027,m))}: ${TLH}"></i>`).join('')+`</div></div>`;
   $('tl').innerHTML=h;
   $('tlsub').textContent=fm(DATA.P[0].a)+' - '+fm(DATA.P[DATA.P.length-1].b)+' 2027';
 })();
@@ -315,6 +361,7 @@ DATA.P.forEach((p,k)=>{
 
 /* months */
 const g=$('g'),tip=$('tip');
+const DUE=BL.map((_,m)=>isoOf(tlDue(2027,m)));
 const ends=new Set();DATA.P.forEach(p=>{ends.add(p.a);ends.add(p.b)});
 for(let m=0;m<12;m++){
   const first=new Date(2027,m,1),n=new Date(2027,m+1,0).getDate(),off=(first.getDay()+6)%7;
@@ -332,8 +379,8 @@ for(let m=0;m<12;m++){
       else{k=IK;act.add(IK);cl+=' ins';a='Cadangan insidentil';b='Jendela '+(c.k+1)+': '+fm(DATA.I[c.k][0])+' - '+fm(DATA.I[c.k][1])}
     }
     let mAttr='';
-    if(d===25){const dd=toD(iso),note=tlNote(dd),tail=tlStatus(dd)+(note?' · '+note:'');
-      cl+=' mk';if(!a){a=TLH;mAttr=tail}else mAttr=TLH+' · '+tail}
+    if(iso===DUE[m]){const dd=toD(iso),note=tlNote(2027,m),tail=tlStatus(dd)+(note?' \u00b7 '+note:'');
+      cl+=' mk';if(!a){a=TLH;mAttr=tail}else mAttr=TLH+' \u00b7 '+tail}
     if(iso===TIS)cl+=' today';
     cells+=`<div class="${cl}" style="${st}" ${k!==''?`data-k="${k}"`:''} data-a="${a}" data-b="${b}"${mAttr?` data-m="${mAttr}"`:''}>${d}</div>`;
   }
@@ -363,9 +410,9 @@ document.addEventListener('scroll',()=>tip.style.display='none',{passive:true});
 
 /* TL schedule */
 (function(){
-  $('ts').textContent='Jadwal kirim laporan monitoring TL ke bagian pelaporan (tiap tanggal 25, 12 kali)';
-  $('tll').innerHTML=BL.map((n,m)=>{const d=toD('2027-'+pad(m+1)+'-25'),nw=nonWork(d);
-    return `<div><b>25 ${n.slice(0,3)} <small style="color:var(--soft);font-weight:500">${DN[d.getUTCDay()]}</small></b><span>${tlStatus(d,true)}${nw?`<em>${reason(d)} · acuan ${fmDay(prevWD(d))}</em>`:''}</span></div>`}).join('');
+  $('ts').textContent='Jadwal kirim laporan monitoring TL ke bagian pelaporan (tiap tanggal 25; bila libur, hari kerja berikutnya)';
+  $('tll').innerHTML=BL.map((n,m)=>{const d=tlDue(2027,m),r=shiftR(2027,m);
+    return `<div><b>${d.getUTCDate()} ${n.slice(0,3)} <small style="color:var(--soft);font-weight:500">${DN[d.getUTCDay()]}</small></b><span>${tlStatus(d,true)}${r?`<em>bergeser dari tgl 25 (${r})</em>`:''}</span></div>`}).join('');
 })();
 
 /* holidays */
