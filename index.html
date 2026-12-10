@@ -1,78 +1,380 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kalender Audit TI 2027</title>
-<meta name="claude:search" content="Kalender tahunan 2027 berisi jadwal penugasan audit TI: empat penugasan terencana dengan fase perencanaan, field work dan pelaporan, empat jendela cadangan insidentil, serta libur nasional dan cuti bersama. Dua belas kalender bulanan berwarna; arahkan kursor ke tanggal untuk detail. Juga disebut kalender rencana audit tahunan atau annual audit plan.">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalender Audit TI 2027</title>
+<meta name="claude:search" content="Kalender tahunan 2027 berisi jadwal penugasan audit TI: empat penugasan terencana dengan fase perencanaan, field work dan pelaporan, empat jendela cadangan insidentil, serta libur nasional dan cuti bersama. Ada ringkasan lini masa tahunan dan dua belas kalender bulanan; klik penugasan untuk menyorot, arahkan kursor ke tanggal untuk detail. Juga disebut kalender rencana audit tahunan atau annual audit plan.">
 <style>
-:root{--bg:#fafaf8;--fg:#1d2330;--mut:#6b7280;--line:#e3e3df;--card:#fff;--hol:#d64545;--wk:#f1f1ee;--ins:#9aa0a6}
-@media(prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e8eaee;--mut:#9aa1ad;--line:#2a2f38;--card:#1b1f26;--wk:#20252d}}
-*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);padding:20px;max-width:1200px;margin:auto}
-h1{font-size:22px;margin:0 0 4px}p.s{color:var(--mut);margin:0 0 14px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<h1>Kalender Audit TI 2027</h1><p class="s">SPI Audit TI, Divisi Teknologi Informasi (Kantor Pusat). Jadwal rencana per 8 Desember 2026; jadwal belum memperhitungkan cuti individu.</p>
-<style>
-.leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;margin-bottom:16px}
-.li{display:flex;gap:8px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px}
-.sw{flex:none;width:14px;height:14px;border-radius:3px;margin-top:2px}
-.li b{display:block;font-size:13px}.li span{color:var(--mut)}
-.ph{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--mut);margin:0 0 16px;align-items:center}
-.ph i{display:inline-block;width:16px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+:root{
+  --bg:#f3f7ff;color-scheme:light;--card:#ffffff;--fg:#141821;--mut:#667085;--soft:#98a2b3;--line:#e7e9ee;
+  --hol:#d92d20;--ins:#98a2b3;--radius:14px;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 1px 3px rgba(16,24,40,.04);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(180deg,#eaf2ff 0,#f6f9ff 420px,#fbfcff 100%) fixed;background-color:var(--bg);color:var(--fg);
+  font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 20px 48px}
+h1,h2,h3,p{margin:0}
+
+/* header */
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.eyebrow{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:6px}
+h1{font-size:30px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+h1 span{color:var(--soft);font-weight:600}
+.asof{font-size:12.5px;color:var(--mut);text-align:right}
+
+/* now banner */
+.now{display:flex;justify-content:space-between;align-items:center;gap:14px 28px;flex-wrap:wrap;background:var(--card);
+  border:1px solid var(--line);border-left:5px solid var(--c0,var(--soft));border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow);margin-bottom:26px}
+.now-l small{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:2px}
+.now-l b{font-size:20px;font-weight:700;letter-spacing:-.01em;margin-right:8px}
+.dtag{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--mut);vertical-align:3px;white-space:nowrap}
+.dtag.hol{color:var(--hol);border-color:color-mix(in srgb,var(--hol) 35%,transparent)}
+.now-r{display:flex;flex-direction:column;gap:6px;align-items:flex-end;text-align:right;max-width:660px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:650;font-size:14.5px;line-height:1.35;padding:7px 13px;border-radius:10px;text-align:left;
+  background:color-mix(in srgb,var(--c,#667085) 12%,var(--card));color:color-mix(in srgb,var(--c,#667085) 72%,var(--fg))}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--c,#667085);flex:none}
+.det{font-size:12.5px;color:var(--mut)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.st small{display:block;font-size:12px;color:var(--mut);margin-bottom:4px}
+.st b{display:block;font-size:24px;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.st b em{font-style:normal;font-size:13px;font-weight:500;color:var(--mut);margin-left:4px;letter-spacing:0}
+.st .nx{font-size:15px;font-weight:650}
+.st .nx-s{display:block;font-size:12px;color:var(--mut);margin-top:2px;font-weight:400}
+
+/* section title */
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 10px}
+.sec h2{font-size:13px;font-weight:650;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}
+.sec span{font-size:12px;color:var(--soft)}
+
+/* timeline */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.tl{padding:14px 16px 10px;margin-bottom:28px}
+.tr{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:10px;min-height:34px;transition:opacity .15s}
+.tr .lb{font-size:12.5px;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:7px}
+.tr .lb i{width:8px;height:8px;border-radius:50%;flex:none}
+.track{position:relative;height:22px}
+.tl-m .track{height:18px}
+.mlab .s{display:none}
+.mkd{position:absolute;top:7px;width:8px;height:8px;background:#f59e0b;border-radius:2px;transform:translateX(-50%) rotate(45deg)}
+.gl{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--line)}
+.mlab{position:absolute;top:0;font-size:11px;color:var(--soft);padding-left:5px;line-height:18px}
+.bar{position:absolute;top:3px;height:16px;border-radius:5px;overflow:hidden;display:flex;cursor:default}
+.bar span{display:block;height:100%}
+.seg0{background:color-mix(in srgb,var(--c) 38%,var(--card))}
+.seg1{background:var(--c)}
+.seg2{background:var(--c);background-image:repeating-linear-gradient(135deg,transparent 0 3px,rgba(255,255,255,.4) 3px 5px)}
+.ibar{position:absolute;top:6px;height:10px;border-radius:5px;background:var(--ins);opacity:.8}
+body[data-focus] .tr[data-k]{opacity:.28}
+body[data-focus="0"] .tr[data-k="0"],body[data-focus="1"] .tr[data-k="1"],body[data-focus="2"] .tr[data-k="2"],body[data-focus="3"] .tr[data-k="3"],body[data-focus="i"] .tr[data-k="i"]{opacity:1}
+
+/* legend chips */
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-bottom:12px}
+.chip{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:10px;align-items:flex-start;text-align:left;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;box-shadow:var(--shadow);
+  transition:border-color .15s,box-shadow .15s,transform .15s}
+.chip.wide{grid-column:1/-1}
+.chip:hover{border-color:var(--c,var(--soft))}
+.chip:focus-visible{outline:2px solid var(--c,var(--fg));outline-offset:2px}
+.chip[aria-pressed="true"]{border-color:var(--c,var(--fg));box-shadow:0 0 0 1px var(--c,var(--fg)),var(--shadow)}
+.chip .sw{flex:none;width:10px;align-self:stretch;border-radius:5px;background:var(--c)}
+.chip b{display:block;font-size:13px;font-weight:650}
+.chip .nm{display:block;font-size:12.5px;color:var(--fg);margin:2px 0 4px}
+.chip .mt{display:block;font-size:12px;color:var(--mut)}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--mut);margin:0 2px 26px;align-items:center}
+.keys span{display:inline-flex;align-items:center;gap:6px}
+.keys i{display:inline-block;width:18px;height:12px;border-radius:4px}
+.hint{margin-left:auto;color:var(--soft)}
+.keys i.kmk{width:10px;height:10px;border-radius:50%;background:#f59e0b}
+
+/* months */
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-bottom:30px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 14px;box-shadow:var(--shadow)}
+.m h3{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:650;margin-bottom:10px}
+.dots{display:inline-flex;gap:4px}
+.dots i{width:8px;height:8px;border-radius:50%}
+.d{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.d .h{font-size:11px;color:var(--soft);padding:2px 0 4px;font-weight:550}
+.d .h.w{opacity:.7}
+.c{height:34px;border-radius:9px;font-size:12.5px;display:flex;align-items:center;justify-content:center;
+  position:relative;color:var(--fg);transition:opacity .15s}
+.c.we{color:var(--soft)}
+.c.hol{background:color-mix(in srgb,var(--hol) 13%,var(--card));color:var(--hol);font-weight:650}
+.c.p0{background:color-mix(in srgb,var(--c) 30%,var(--card));color:color-mix(in srgb,var(--c) 80%,var(--fg));font-weight:600}
+.c.p1{background:var(--c);color:#fff;font-weight:600}
+.c.p2{background:var(--c);background-image:repeating-linear-gradient(135deg,transparent 0 3px,rgba(255,255,255,.38) 3px 5px);color:#fff;font-weight:600}
+.c.ins{background:color-mix(in srgb,var(--ins) 28%,var(--card));color:var(--fg)}
+.c.edge{box-shadow:inset 0 0 0 2px var(--card),0 0 0 2px var(--c)}
+.c.mk::after{content:"";position:absolute;top:-3px;right:-3px;width:10px;height:10px;border-radius:50%;background:#f59e0b;box-shadow:0 0 0 2px var(--card)}
+.c.today{box-shadow:inset 0 0 0 2px var(--fg)}
+body[data-focus] .c[data-k]{opacity:.18}
+body[data-focus="0"] .c[data-k="0"],body[data-focus="1"] .c[data-k="1"],body[data-focus="2"] .c[data-k="2"],body[data-focus="3"] .c[data-k="3"],body[data-focus="i"] .c[data-k="i"]{opacity:1}
+
+/* table */
+.tw{overflow-x:auto;margin-bottom:18px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:11px 16px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child{white-space:normal;min-width:240px}
+th{font-size:12px;color:var(--mut);font-weight:600;background:transparent}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:9px;vertical-align:1px}
+.tag{display:inline-block;font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:1px}
+
+/* holidays */
+details{margin-bottom:18px;padding:0}
+summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:600;font-size:13px;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mut);font-size:18px;line-height:1;font-weight:400}
+details[open] summary::after{content:"\2212"}
+.hl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 24px;padding:0 16px 14px}
+.hl div{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:12.5px}
+.hl b{flex:none;width:76px;font-weight:600}
+.hl span{color:var(--mut)}
+.hl em{font-style:normal;color:var(--hol);font-size:11px;margin-left:6px}
+
+.note{font-size:12px;color:var(--mut);line-height:1.6;max-width:880px}
+
+/* tooltip */
+#tip{position:fixed;pointer-events:none;display:none;z-index:20;max-width:270px;
+  background:#101828;color:#fff;border-radius:10px;padding:8px 11px;font-size:12px;line-height:1.4;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#tip b{display:block;font-weight:650}
+#tip span{display:block;color:#cbd2de}
+#tip .tm{margin-top:5px;padding-top:5px;border-top:1px solid #344054;color:#fcd34d}
+
+@media (max-width:760px){
+  .wrap{padding:22px 14px 36px}
+  h1{font-size:25px}
+  .asof{text-align:left}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .tr{grid-template-columns:78px 1fr;gap:8px}
+  .tr .lb i{display:none}
+  .hint{display:none}
+  .now-r{align-items:flex-start;text-align:left}
+  .mlab .f{display:none}.mlab .s{display:inline}.mlab{padding-left:2px}
+  .st b em{display:block;margin:2px 0 0}
+  th,td{padding:10px 12px}td:first-child{min-width:190px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
-<div class="leg" id="leg"></div>
-<div class="ph"><span><i style="background:#555;opacity:.45"></i>Perencanaan (3 hk, warna pudar)</span><span><i style="background:#555"></i>Field work (warna penuh)</span><span><i style="background:#555;opacity:.75;background-image:repeating-linear-gradient(45deg,transparent 0 3px,rgba(255,255,255,.55) 3px 5px)"></i>Pelaporan (7 hk, garis)</span><span><i style="background:var(--hol)"></i>Libur nasional / cuti bersama</span></div>
-<style>
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.m{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 10px 12px}
-.m h3{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between}.m h3 small{color:var(--mut);font-weight:400}
-.d{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
-.d .h{font-size:10.5px;color:var(--mut);padding:2px 0}
-.c{height:32px;border-radius:5px;font-size:12px;display:flex;align-items:center;justify-content:center;position:relative;cursor:default}
-.c.we{background:var(--wk);color:var(--mut)}
-.c.hl{background:var(--hol);color:#fff;font-weight:600}
-.c.hl.we{opacity:.7}
-.c.p0{opacity:.5}.c.p2{background-image:repeating-linear-gradient(45deg,transparent 0 3px,rgba(255,255,255,.45) 3px 5px)}
-.c.t{color:#fff;font-weight:600}.c.i{color:#fff}
-.c.ar{outline:2px solid var(--fg);outline-offset:-2px}
-#tip{position:fixed;pointer-events:none;background:#111;color:#fff;font-size:12px;padding:6px 9px;border-radius:6px;max-width:260px;display:none;z-index:9}
-</style>
-<div class="g" id="g"></div><div id="tip"></div>
-<style>
-table{border-collapse:collapse;width:100%;margin:20px 0 6px;background:var(--card);border:1px solid var(--line);font-size:12.5px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:600}
-.n{color:var(--mut);font-size:12px}
-</style>
-<table id="tb"></table>
-<p class="n">Hari kerja dihitung di luar Sabtu-Minggu, libur nasional dan cuti bersama 2027 (SKB 3 Menteri; perlu dicocokkan dengan salinan resmi). Insidentil adalah cadangan 30 hari kerja yang dapat digeser bila ada penugasan mendesak. Kotak bergaris tebal = tanggal mulai dan selesai penugasan.</p>
+</head>
+<body>
+<div class="wrap">
+  <section class="now" id="now" aria-live="polite"></section>
+  <header class="top">
+    <div>
+      <p class="eyebrow">SPI Audit TI &middot; Divisi Teknologi Informasi, Kantor Pusat</p>
+      <h1>Kalender Audit TI <span>2027</span></h1>
+    </div>
+    <p class="asof">Jadwal rencana per 8 Desember 2026<br>Belum memperhitungkan cuti individu</p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Ringkasan"></section>
+
+  <div class="sec"><h2>Lini masa 2027</h2><span id="tlsub"></span></div>
+  <section class="card tl" id="tl" aria-label="Lini masa tahunan"></section>
+
+  <div class="sec"><h2>Penugasan</h2><span class="hint">Klik untuk menyorot di kalender</span></div>
+  <section class="chips" id="chips"></section>
+  <div class="keys">
+    <span><i style="background:color-mix(in srgb,#667085 30%,var(--card))"></i>Perencanaan (3 hk)</span>
+    <span><i style="background:#667085"></i>Field work</span>
+    <span><i style="background:#667085;background-image:repeating-linear-gradient(135deg,transparent 0 3px,rgba(255,255,255,.4) 3px 5px)"></i>Pelaporan (7 hk)</span>
+    <span><i style="background:color-mix(in srgb,var(--hol) 13%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hol) 40%,transparent)"></i>Libur nasional / cuti bersama</span>
+    <span><i style="background:var(--card);box-shadow:0 0 0 2px #667085"></i>Hari pertama dan terakhir</span>
+    <span><i class="kmk"></i>Tgl 25: kirim laporan monitoring TL ke bagian pelaporan</span>
+  </div>
+
+  <div class="sec"><h2>Kalender bulanan</h2></div>
+  <section class="g" id="g"></section>
+
+  <div class="sec"><h2>Rincian jadwal</h2></div>
+  <section class="card tw"><table id="tb"></table></section>
+
+  <details class="card" id="td"><summary id="ts"></summary><div class="hl" id="tll"></div></details>
+  <details class="card" id="hd"><summary id="hs"></summary><div class="hl" id="hl"></div></details>
+
+  <p class="note">Hari kerja dihitung di luar Sabtu-Minggu, libur nasional dan cuti bersama 2027 (SKB 3 Menteri; perlu dicocokkan dengan salinan resmi). Insidentil adalah cadangan 30 hari kerja yang dapat digeser bila ada penugasan mendesak. Laporan monitoring tindak lanjut (TL) dikirim ke bagian pelaporan setiap tanggal 25; bila tanggal 25 jatuh pada akhir pekan atau libur, tanggal tetap ditandai dan hari kerja sebelumnya ditampilkan hanya sebagai acuan (belum ditetapkan sebagai aturan). Status "Akan datang / Jatuh tempo / Telah lewat" dihitung dari tanggal saja dan tidak menunjukkan apakah laporan sudah terkirim.</p>
+</div>
+<div id="tip" role="tooltip"></div>
+
 <script>
 const DATA={"cells": {"2027-01-11": {"t": "P", "k": 0, "ph": "Perencanaan"}, "2027-01-12": {"t": "P", "k": 0, "ph": "Perencanaan"}, "2027-01-13": {"t": "P", "k": 0, "ph": "Perencanaan"}, "2027-01-14": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-15": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-18": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-19": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-20": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-21": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-22": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-25": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-26": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-27": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-28": {"t": "P", "k": 0, "ph": "Field work"}, "2027-01-29": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-01": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-02": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-03": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-04": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-08": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-09": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-10": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-11": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-12": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-15": {"t": "P", "k": 0, "ph": "Field work"}, "2027-02-16": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-02-17": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-02-18": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-02-19": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-02-22": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-02-23": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-02-24": {"t": "P", "k": 0, "ph": "Pelaporan"}, "2027-04-06": {"t": "P", "k": 1, "ph": "Perencanaan"}, "2027-04-07": {"t": "P", "k": 1, "ph": "Perencanaan"}, "2027-04-08": {"t": "P", "k": 1, "ph": "Perencanaan"}, "2027-04-09": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-12": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-13": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-14": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-15": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-16": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-19": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-20": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-21": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-22": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-23": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-26": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-27": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-28": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-29": {"t": "P", "k": 1, "ph": "Field work"}, "2027-04-30": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-03": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-04": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-05": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-07": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-10": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-11": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-12": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-13": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-14": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-21": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-24": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-25": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-26": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-27": {"t": "P", "k": 1, "ph": "Field work"}, "2027-05-28": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-05-31": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-06-02": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-06-03": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-06-04": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-06-07": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-06-08": {"t": "P", "k": 1, "ph": "Pelaporan"}, "2027-07-07": {"t": "P", "k": 2, "ph": "Perencanaan"}, "2027-07-08": {"t": "P", "k": 2, "ph": "Perencanaan"}, "2027-07-09": {"t": "P", "k": 2, "ph": "Perencanaan"}, "2027-07-12": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-13": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-14": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-15": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-16": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-19": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-20": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-21": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-22": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-23": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-26": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-27": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-28": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-29": {"t": "P", "k": 2, "ph": "Field work"}, "2027-07-30": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-02": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-03": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-04": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-05": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-06": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-09": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-10": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-11": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-12": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-13": {"t": "P", "k": 2, "ph": "Field work"}, "2027-08-16": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-08-18": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-08-19": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-08-20": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-08-23": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-08-24": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-08-25": {"t": "P", "k": 2, "ph": "Pelaporan"}, "2027-09-21": {"t": "P", "k": 3, "ph": "Perencanaan"}, "2027-09-22": {"t": "P", "k": 3, "ph": "Perencanaan"}, "2027-09-23": {"t": "P", "k": 3, "ph": "Perencanaan"}, "2027-09-24": {"t": "P", "k": 3, "ph": "Field work"}, "2027-09-27": {"t": "P", "k": 3, "ph": "Field work"}, "2027-09-28": {"t": "P", "k": 3, "ph": "Field work"}, "2027-09-29": {"t": "P", "k": 3, "ph": "Field work"}, "2027-09-30": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-01": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-04": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-05": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-06": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-07": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-08": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-11": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-12": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-13": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-14": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-15": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-18": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-19": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-20": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-21": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-22": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-25": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-26": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-27": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-28": {"t": "P", "k": 3, "ph": "Field work"}, "2027-10-29": {"t": "P", "k": 3, "ph": "Field work"}, "2027-11-01": {"t": "P", "k": 3, "ph": "Field work"}, "2027-11-02": {"t": "P", "k": 3, "ph": "Field work"}, "2027-11-03": {"t": "P", "k": 3, "ph": "Field work"}, "2027-11-04": {"t": "P", "k": 3, "ph": "Field work"}, "2027-11-05": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-11-08": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-11-09": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-11-10": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-11-11": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-11-12": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-11-15": {"t": "P", "k": 3, "ph": "Pelaporan"}, "2027-02-25": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-02-26": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-03-01": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-03-02": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-03-03": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-03-04": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-03-05": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-03-16": {"t": "I", "k": 0, "ph": "Insidentil"}, "2027-06-09": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-10": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-11": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-14": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-15": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-16": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-17": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-06-18": {"t": "I", "k": 1, "ph": "Insidentil"}, "2027-08-26": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-08-27": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-08-30": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-08-31": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-09-01": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-09-02": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-09-03": {"t": "I", "k": 2, "ph": "Insidentil"}, "2027-11-16": {"t": "I", "k": 3, "ph": "Insidentil"}, "2027-11-17": {"t": "I", "k": 3, "ph": "Insidentil"}, "2027-11-18": {"t": "I", "k": 3, "ph": "Insidentil"}, "2027-11-19": {"t": "I", "k": 3, "ph": "Insidentil"}, "2027-11-22": {"t": "I", "k": 3, "ph": "Insidentil"}, "2027-11-23": {"t": "I", "k": 3, "ph": "Insidentil"}, "2027-11-24": {"t": "I", "k": 3, "ph": "Insidentil"}}, "hol": {"2027-01-01": ["Libur Nasional", "Tahun Baru 2027 Masehi"], "2027-01-05": ["Libur Nasional", "Isra Mikraj Nabi Muhammad SAW 1448 H"], "2027-02-05": ["Cuti Bersama", "Tahun Baru Imlek 2578 Kongzili"], "2027-02-06": ["Libur Nasional", "Tahun Baru Imlek 2578 Kongzili"], "2027-03-08": ["Libur Nasional", "Hari Suci Nyepi (Tahun Baru Saka 1949)"], "2027-03-09": ["Cuti Bersama", "Hari Raya Idulfitri 1448 H"], "2027-03-10": ["Libur Nasional", "Hari Raya Idulfitri 1448 H (hari ke-1)"], "2027-03-11": ["Libur Nasional", "Hari Raya Idulfitri 1448 H (hari ke-2)"], "2027-03-12": ["Cuti Bersama", "Hari Raya Idulfitri 1448 H"], "2027-03-15": ["Cuti Bersama", "Hari Raya Idulfitri 1448 H"], "2027-03-25": ["Cuti Bersama", "Wafat Yesus Kristus"], "2027-03-26": ["Libur Nasional", "Wafat Yesus Kristus"], "2027-03-28": ["Libur Nasional", "Paskah (Kebangkitan Yesus Kristus)"], "2027-05-01": ["Libur Nasional", "Hari Buruh Internasional"], "2027-05-06": ["Libur Nasional", "Kenaikan Yesus Kristus"], "2027-05-17": ["Libur Nasional", "Hari Raya Iduladha 1448 H"], "2027-05-18": ["Cuti Bersama", "Hari Raya Iduladha 1448 H"], "2027-05-19": ["Cuti Bersama", "Hari Raya Waisak 2571 BE"], "2027-05-20": ["Libur Nasional", "Hari Raya Waisak 2571 BE"], "2027-06-01": ["Libur Nasional", "Hari Lahir Pancasila"], "2027-06-06": ["Libur Nasional", "Tahun Baru Islam 1449 H"], "2027-08-15": ["Libur Nasional", "Maulid Nabi Muhammad SAW"], "2027-08-17": ["Libur Nasional", "Hari Proklamasi Kemerdekaan RI"], "2027-12-24": ["Cuti Bersama", "Natal (Kelahiran Yesus Kristus)"], "2027-12-25": ["Libur Nasional", "Natal (Kelahiran Yesus Kristus)"], "2027-12-26": ["Libur Nasional", "Isra Mikraj Nabi Muhammad SAW 1449 H"]}, "P": [{"c": "P1", "nm": "Aset, Kapasitas dan Infrastruktur Layanan TI", "a": "2027-01-11", "b": "2027-02-24", "t": 32, "fw": 22, "col": "#2a6fb0"}, {"c": "P2", "nm": "Portofolio, Proyek, Pengembangan Solusi dan Vendor TI", "a": "2027-04-06", "b": "2027-06-08", "t": 40, "fw": 30, "col": "#2f8f6b"}, {"c": "P3", "nm": "Keamanan Informasi, Manajemen Akses dan Perlindungan Data Pribadi", "a": "2027-07-07", "b": "2027-08-25", "t": 35, "fw": 25, "col": "#c9701f"}, {"c": "P4", "nm": "Tata Kelola, Perencanaan Strategis, Manajemen Risiko, Pusat Data dan Keberlangsungan Layanan TI", "a": "2027-09-21", "b": "2027-11-15", "t": 40, "fw": 30, "col": "#7b4fa3"}], "I": [["2027-02-25", "2027-03-16", 8], ["2027-06-09", "2027-06-18", 8], ["2027-08-26", "2027-09-03", 7], ["2027-11-16", "2027-11-24", 7]]};
 const BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
 const HR=['Sen','Sel','Rab','Kam','Jum','Sab','Min'];
-const IC=['#8a8f98','#8a8f98','#8a8f98','#8a8f98'];
-const fm=s=>{const d=new Date(s+'T00:00:00');return d.getDate()+' '+BL[d.getMonth()].slice(0,3)};
-const leg=document.getElementById('leg');
-DATA.P.forEach((p,k)=>{leg.insertAdjacentHTML('beforeend',`<div class="li"><div class="sw" style="background:${p.col}"></div><div><b>Penugasan ${k+1}: ${fm(p.a)} - ${fm(p.b)}</b>${p.nm}<br><span>${p.t} hari kerja (perencanaan 3, field work ${p.fw}, pelaporan 7)</span></div></div>`)});
-leg.insertAdjacentHTML('beforeend',`<div class="li"><div class="sw" style="background:var(--ins)"></div><div><b>Cadangan insidentil (30 hari kerja)</b>${DATA.I.map(w=>fm(w[0])+'-'+fm(w[1])+' ('+w[2]+')').join('; ')}</div></div>`);
-const ends=new Set();DATA.P.forEach(p=>{ends.add(p.a);ends.add(p.b)});
-const g=document.getElementById('g'),tip=document.getElementById('tip');
-for(let m=0;m<12;m++){
- const first=new Date(2027,m,1),n=new Date(2027,m+1,0).getDate();let off=(first.getDay()+6)%7;
- let h=`<div class="m"><h3>${BL[m]} <small>2027</small></h3><div class="d">`+HR.map(x=>`<div class="h">${x}</div>`).join('');
- for(let i=0;i<off;i++)h+='<div></div>';
- for(let d=1;d<=n;d++){
-  const iso=`2027-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,dow=(off+d-1)%7,we=dow>=5,hol=DATA.hol[iso],c=DATA.cells[iso];
-  let cl='c',st='',tt='';
-  if(we)cl+=' we';
-  if(hol){cl+=' hl';tt=hol[1]+' ('+hol[0]+')'}
-  else if(c){
-   if(c.t==='P'){const p=DATA.P[c.k];cl+=' t'+(c.ph==='Perencanaan'?' p0':c.ph==='Pelaporan'?' p2':'');st=`background-color:${p.col}`;tt=`Penugasan ${c.k+1} - ${c.ph}`;if(ends.has(iso))cl+=' ar'}
-   else{cl+=' i';st='background:var(--ins)';tt='Cadangan insidentil (jendela '+(c.k+1)+')'}
-  }
-  h+=`<div class="${cl}" style="${st}" data-t="${tt}">${d}</div>`;
- }
- g.insertAdjacentHTML('beforeend',h+'</div></div>');
+const DN=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
+const DAY=864e5,Y0=Date.UTC(2027,0,1),YD=365;
+const toD=s=>new Date(s+'T00:00:00Z');
+const pos=s=>(toD(s)-Y0)/DAY/YD*100;
+const posEnd=s=>pos(s)+100/YD;
+const fm=s=>{const d=toD(s);return d.getUTCDate()+' '+BL[d.getUTCMonth()].slice(0,3)};
+const $=id=>document.getElementById(id);
+const IK='i';
+const FULL=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const HOLX=Object.assign({'2026-12-25':['Libur Nasional','Natal (Kelahiran Yesus Kristus)']},DATA.hol);
+const isoOf=d=>d.toISOString().slice(0,10);
+const pad=n=>String(n).padStart(2,'0');
+const fmFull=d=>FULL[d.getUTCDay()]+', '+d.getUTCDate()+' '+BL[d.getUTCMonth()]+' '+d.getUTCFullYear();
+const fmDay=d=>DN[d.getUTCDay()]+' '+d.getUTCDate()+' '+BL[d.getUTCMonth()].slice(0,3);
+const ov=new URLSearchParams(location.search).get('today');
+const TD=/^\d{4}-\d{2}-\d{2}$/.test(ov||'')?toD(ov):(n=>new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())))(new Date());
+const TIS=isoOf(TD);
+const nonWork=d=>{const w=d.getUTCDay();return w===0||w===6||!!HOLX[isoOf(d)]};
+const reason=d=>{const h=HOLX[isoOf(d)],w=d.getUTCDay();return h?h[1]:(w===0||w===6?'akhir pekan':'')};
+const prevWD=d=>{let x=new Date(d.getTime());do{x=new Date(x.getTime()-DAY)}while(nonWork(x));return x};
+const dleft=d=>Math.round((d-TD)/DAY);
+const tlStatus=(d,short)=>{const n=dleft(d);return n>0?(short?'Akan datang':'Akan datang, '+n+' hari lagi'):n===0?'Jatuh tempo hari ini':'Telah lewat'};
+const tlNote=d=>nonWork(d)?'Tgl 25 jatuh pada '+reason(d)+'; acuan hari kerja sebelumnya: '+fmDay(prevWD(d)):'';
+const TLH='Laporan monitoring TL ke bagian pelaporan';
+const t25=(()=>{let d=new Date(Date.UTC(TD.getUTCFullYear(),TD.getUTCMonth(),25));if(d<TD)d=new Date(Date.UTC(TD.getUTCFullYear(),TD.getUTCMonth()+1,25));return d})();
+
+DATA.P.forEach((p,k)=>{
+  const ds=Object.keys(DATA.cells).filter(d=>DATA.cells[d].t==='P'&&DATA.cells[d].k===k).sort();
+  const first=ph=>ds.find(d=>DATA.cells[d].ph===ph);
+  p.fw0=first('Field work');p.rp0=first('Pelaporan');
+});
+function status(){
+  for(let k=0;k<DATA.P.length;k++){const p=DATA.P[k];
+    if(p.a<=TIS&&TIS<=p.b){
+      const ph=TIS<p.fw0?'Perencanaan':TIS<p.rp0?'Field work':'Pelaporan';
+      const done=Object.keys(DATA.cells).filter(d=>DATA.cells[d].t==='P'&&DATA.cells[d].k===k&&d<=TIS).length;
+      return {col:p.col,title:ph+' audit '+p.nm,det:'Penugasan '+(k+1)+' · '+done+' dari '+p.t+' hari kerja berjalan · selesai '+fm(p.b)}}}
+  for(let j=0;j<DATA.I.length;j++){const w=DATA.I[j];
+    if(w[0]<=TIS&&TIS<=w[1])return {col:'#98a2b3',title:'Masa cadangan insidentil (jendela '+(j+1)+')',det:'Cadangan untuk penugasan mendesak · berlangsung s.d. '+fm(w[1])}}
+  const nk=DATA.P.findIndex(p=>p.a>TIS);
+  if(nk>=0){const p=DATA.P[nk];return {col:'',title:'Belum masuk masa audit',det:'Berikutnya: Penugasan '+(nk+1)+' dimulai '+fm(p.a)+' ('+dleft(toD(p.a))+' hari lagi) · '+p.nm}}
+  return {col:'',title:'Seluruh penugasan 2027 telah selesai',det:'Tidak ada penugasan terencana setelah '+fm(DATA.P[DATA.P.length-1].b)};
 }
-g.addEventListener('mousemove',e=>{const t=e.target.dataset&&e.target.dataset.t;if(!t){tip.style.display='none';return}tip.textContent=t;tip.style.display='block';tip.style.left=Math.min(e.clientX+12,innerWidth-270)+'px';tip.style.top=(e.clientY+14)+'px'});
+(function(){
+  const s=status(),h=HOLX[TIS],w=TD.getUTCDay();
+  const tag=h?`<span class="dtag hol">${h[1]}</span>`:(w===0||w===6?'<span class="dtag">Akhir pekan</span>':'');
+  const el=$('now');el.style.setProperty('--c0',s.col||'var(--soft)');
+  el.innerHTML=`<div class="now-l"><small>Hari ini</small><b>${fmFull(TD)}</b>${tag}</div>`+
+    `<div class="now-r"><span class="pill"${s.col?` style="--c:${s.col}"`:''}><i></i>${s.title}</span><span class="det">${s.det}</span></div>`;
+})();
+
+
+/* phase starts per assignment */
+DATA.P.forEach((p,k)=>{
+  const ds=Object.keys(DATA.cells).filter(d=>DATA.cells[d].t==='P'&&DATA.cells[d].k===k).sort();
+  const first=ph=>ds.find(d=>DATA.cells[d].ph===ph);
+  p.fw0=first('Field work');p.rp0=first('Pelaporan');
+});
+
+/* stats */
+(function(){
+  const tot=DATA.P.reduce((a,p)=>a+p.t,0),fw=DATA.P.reduce((a,p)=>a+p.fw,0),ins=DATA.I.reduce((a,w)=>a+w[2],0);
+  const n=dleft(t25),nw=nonWork(t25);
+  $('stats').innerHTML=
+   `<div class="st"><small>Penugasan terencana</small><b>${DATA.P.length}<em>penugasan</em></b></div>`+
+   `<div class="st"><small>Total hari kerja penugasan</small><b>${tot}<em>hk &middot; ${fw} field work</em></b></div>`+
+   `<div class="st"><small>Cadangan insidentil</small><b>${ins}<em>hk &middot; ${DATA.I.length} jendela</em></b></div>`+
+   `<div class="st"><small>Laporan monitoring TL berikutnya</small><b class="nx">${t25.getUTCDate()} ${BL[t25.getUTCMonth()].slice(0,3)} ${t25.getUTCFullYear()}</b><span class="nx-s">${n===0?'Jatuh tempo hari ini':n+' hari lagi'}${nw?' &middot; jatuh pada '+reason(t25):''}</span></div>`;
+})();
+
+/* timeline */
+(function(){
+  const lines=()=>BL.map((_,m)=>`<i class="gl" style="left:${pos('2027-'+String(m+1).padStart(2,'0')+'-01')}%"></i>`).join('');
+  let h=`<div class="tr"><span></span><div class="track" style="height:18px">`+
+    BL.map((n,m)=>`<span class="mlab" style="left:${pos('2027-'+String(m+1).padStart(2,'0')+'-01')}%"><span class="f">${n.slice(0,3)}</span><span class="s">${n[0]}</span></span>`).join('')+`</div></div>`;
+  DATA.P.forEach((p,k)=>{
+    const segs=[[p.a,p.fw0,0],[p.fw0,p.rp0,1],[p.rp0,null,2]].map(s=>{
+      const l=pos(s[0]),r=s[1]?pos(s[1]):posEnd(p.b);
+      return `<span class="seg${s[2]}" style="width:${(r-l)/(posEnd(p.b)-pos(p.a))*100}%"></span>`}).join('');
+    h+=`<div class="tr" data-k="${k}"><span class="lb"><i style="background:${p.col}"></i>Penugasan ${k+1}</span>`+
+       `<div class="track">${lines()}<div class="bar" style="--c:${p.col};left:${pos(p.a)}%;width:${posEnd(p.b)-pos(p.a)}%" title="${p.nm}: ${fm(p.a)} - ${fm(p.b)}">${segs}</div></div></div>`;
+  });
+  h+=`<div class="tr" data-k="${IK}"><span class="lb"><i style="background:var(--ins)"></i>Insidentil</span><div class="track">${lines()}`+
+     DATA.I.map((w,j)=>`<div class="ibar" style="left:${pos(w[0])}%;width:${posEnd(w[1])-pos(w[0])}%" title="Insidentil jendela ${j+1}: ${fm(w[0])} - ${fm(w[1])}"></div>`).join('')+`</div></div>`;
+  h+=`<div class="tr"><span class="lb"><i style="background:#f59e0b"></i>Laporan TL</span><div class="track">${lines()}`+
+     BL.map((n,m)=>`<i class="mkd" style="left:${pos('2027-'+pad(m+1)+'-25')+50/YD}%" title="25 ${n}: ${TLH}"></i>`).join('')+`</div></div>`;
+  $('tl').innerHTML=h;
+  $('tlsub').textContent=fm(DATA.P[0].a)+' - '+fm(DATA.P[DATA.P.length-1].b)+' 2027';
+})();
+
+/* chips (also focus filter) */
+(function(){
+  let h='';
+  DATA.P.forEach((p,k)=>{h+=`<button class="chip" data-k="${k}" aria-pressed="false" style="--c:${p.col}"><span class="sw"></span><span><b>Penugasan ${k+1}</b><span class="nm">${p.nm}</span><span class="mt">${fm(p.a)} - ${fm(p.b)} &middot; ${p.t} hk (fw ${p.fw})</span></span></button>`});
+  h+=`<button class="chip wide" data-k="${IK}" aria-pressed="false" style="--c:var(--ins)"><span class="sw"></span><span><b>Cadangan insidentil</b><span class="nm">Disisipkan di antara penugasan</span><span class="mt">${DATA.I.map(w=>fm(w[0])+' - '+fm(w[1])+' ('+w[2]+')').join(' &middot; ')}</span></span></button>`;
+  $('chips').innerHTML=h;
+  $('chips').addEventListener('click',e=>{
+    const b=e.target.closest('.chip');if(!b)return;
+    const on=b.getAttribute('aria-pressed')==='true';
+    document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+    if(on)delete document.body.dataset.focus;
+    else{b.setAttribute('aria-pressed','true');document.body.dataset.focus=b.dataset.k}
+  });
+})();
+
+/* months */
+const g=$('g'),tip=$('tip');
+const ends=new Set();DATA.P.forEach(p=>{ends.add(p.a);ends.add(p.b)});
+for(let m=0;m<12;m++){
+  const first=new Date(2027,m,1),n=new Date(2027,m+1,0).getDate(),off=(first.getDay()+6)%7;
+  const act=new Set();
+  let cells='';
+  for(let d=1;d<=n;d++){
+    const iso=`2027-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,dow=(off+d-1)%7,we=dow>=5,hol=DATA.hol[iso],c=DATA.cells[iso];
+    let cl='c',st='',a='',b='',k='';
+    if(we)cl+=' we';
+    if(hol){cl+=' hol';a=hol[1];b=hol[0]}
+    else if(c){
+      if(c.t==='P'){const p=DATA.P[c.k];k=c.k;act.add(String(c.k));
+        cl+=' '+(c.ph==='Perencanaan'?'p0':c.ph==='Pelaporan'?'p2':'p1');st=`--c:${p.col}`;
+        a='Penugasan '+(c.k+1)+' · '+c.ph;b=p.nm;if(ends.has(iso))cl+=' edge'}
+      else{k=IK;act.add(IK);cl+=' ins';a='Cadangan insidentil';b='Jendela '+(c.k+1)+': '+fm(DATA.I[c.k][0])+' - '+fm(DATA.I[c.k][1])}
+    }
+    let mAttr='';
+    if(d===25){const dd=toD(iso),note=tlNote(dd),tail=tlStatus(dd)+(note?' · '+note:'');
+      cl+=' mk';if(!a){a=TLH;mAttr=tail}else mAttr=TLH+' · '+tail}
+    if(iso===TIS)cl+=' today';
+    cells+=`<div class="${cl}" style="${st}" ${k!==''?`data-k="${k}"`:''} data-a="${a}" data-b="${b}"${mAttr?` data-m="${mAttr}"`:''}>${d}</div>`;
+  }
+  const dots=[...act].map(x=>`<i style="background:${x===IK?'var(--ins)':DATA.P[+x].col}"></i>`).join('');
+  g.insertAdjacentHTML('beforeend',
+   `<div class="m"><h3>${BL[m]}<span class="dots">${dots}</span></h3><div class="d">`+
+   HR.map((x,i)=>`<div class="h${i>=5?' w':''}">${x}</div>`).join('')+'<div></div>'.repeat(off)+cells+'</div></div>');
+}
+const show=(el,x,y)=>{
+  const a=el.dataset&&el.dataset.a;if(!a){tip.style.display='none';return}
+  tip.innerHTML=`<b>${a}</b>${el.dataset.b?`<span>${el.dataset.b}</span>`:''}${el.dataset.m?`<span class="tm">${el.dataset.m}</span>`:''}`;tip.style.display='block';
+  const w=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(x+12,innerWidth-w-8))+'px';tip.style.top=(y+16)+'px'};
+g.addEventListener('mousemove',e=>show(e.target,e.clientX,e.clientY));
 g.addEventListener('mouseleave',()=>tip.style.display='none');
-const tb=document.getElementById('tb');
-let rows='<tr><th>Kegiatan</th><th>Mulai</th><th>Selesai</th><th>Hari kerja</th></tr>';
-const evs=[];DATA.P.forEach((p,k)=>evs.push([p.a,p.b,`<b>Penugasan ${k+1}</b> - ${p.nm}`,p.t]));DATA.I.forEach((w,j)=>evs.push([w[0],w[1],`Insidentil (cadangan) jendela ${j+1}`,w[2]]));
-evs.sort((a,b)=>a[0]<b[0]?-1:1).forEach(e=>rows+=`<tr><td>${e[2]}</td><td>${fm(e[0])}</td><td>${fm(e[1])}</td><td>${e[3]}</td></tr>`);
-tb.innerHTML=rows;
-</script></body></html>
+g.addEventListener('click',e=>{const r=e.target.getBoundingClientRect();show(e.target,r.left,r.bottom-8)});
+document.addEventListener('scroll',()=>tip.style.display='none',{passive:true});
+
+/* table */
+(function(){
+  let rows='<tr><th>Kegiatan</th><th>Mulai</th><th>Selesai</th><th class="num">Hari kerja</th></tr>';
+  const ev=[];
+  DATA.P.forEach((p,k)=>ev.push([p.a,p.b,`<span class="dot" style="background:${p.col}"></span><b>Penugasan ${k+1}</b> &middot; ${p.nm}`,p.t]));
+  DATA.I.forEach((w,j)=>ev.push([w[0],w[1],`<span class="dot" style="background:var(--ins)"></span>Insidentil (cadangan) jendela ${j+1}<span class="tag">cadangan</span>`,w[2]]));
+  ev.sort((a,b)=>a[0]<b[0]?-1:1).forEach(e=>rows+=`<tr><td>${e[2]}</td><td>${fm(e[0])}</td><td>${fm(e[1])}</td><td class="num">${e[3]}</td></tr>`);
+  $('tb').innerHTML=rows;
+})();
+
+/* TL schedule */
+(function(){
+  $('ts').textContent='Jadwal kirim laporan monitoring TL ke bagian pelaporan (tiap tanggal 25, 12 kali)';
+  $('tll').innerHTML=BL.map((n,m)=>{const d=toD('2027-'+pad(m+1)+'-25'),nw=nonWork(d);
+    return `<div><b>25 ${n.slice(0,3)} <small style="color:var(--soft);font-weight:500">${DN[d.getUTCDay()]}</small></b><span>${tlStatus(d,true)}${nw?`<em>${reason(d)} · acuan ${fmDay(prevWD(d))}</em>`:''}</span></div>`}).join('');
+})();
+
+/* holidays */
+(function(){
+  const ks=Object.keys(DATA.hol).sort();
+  $('hs').textContent=`Libur nasional dan cuti bersama 2027 (${ks.length} hari)`;
+  $('hl').innerHTML=ks.map(k=>{const d=toD(k);const cb=DATA.hol[k][0]==='Cuti Bersama';
+    return `<div><b>${d.getUTCDate()} ${BL[d.getUTCMonth()].slice(0,3)} <small style="color:var(--soft);font-weight:500">${DN[d.getUTCDay()]}</small></b><span>${DATA.hol[k][1]}${cb?'<em>cuti bersama</em>':''}</span></div>`}).join('');
+})();
+</script>
+</body>
+</html>
